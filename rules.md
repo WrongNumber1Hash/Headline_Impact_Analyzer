@@ -1,7 +1,4 @@
-
-**This is a template for writing down a game**
-
-# **Game Title**
+# **Headline Impact Analyzer**
 
 
 **# of Players | Ages | # of Minutes to Play**
